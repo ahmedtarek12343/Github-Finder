@@ -1,5 +1,3 @@
-import React from "react";
-import type { User } from "../types";
 import { FaClock, FaUser } from "react-icons/fa";
 import { useQueryClient } from "@tanstack/react-query";
 import { fetchGithubUser } from "../api/github";
