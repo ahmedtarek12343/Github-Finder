@@ -1,9 +1,8 @@
-import React, { use, useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { fetchGithubUser, searchGithubUser } from "../api/github";
 import UserCard from "./UserCard";
 import { ToastContainer, toast } from "react-toastify";
-import type { User } from "../types";
 import "react-toastify/dist/ReactToastify.css";
 import RecentSearches from "./RecentSearches";
 import { useDebounce } from "use-debounce";
